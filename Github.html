@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Cake Recipe</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+            padding: 0;
+            line-height: 1.6;
+            background-color: orange;
+        }
+
+        header, footer {
+            text-align: center;
+            background-color: grey;
+            padding: 15px;
+            border-radius: 8px;
+        }
+
+        h1 {
+            color: red;
+        }
+
+        h2 {
+            color: violet;
+            padding-bottom: 5px;
+        }
+
+        figure {
+            text-align: center;
+            margin-top: 30px;
+        }
+
+        img {
+            max-width: 100%;
+            height: auto;
+            border: 2px solid green;
+            border-radius: 10px;
+        }
+
+        figcaption {
+            font-style: italic;
+            color: grey;
+            margin-top: 10px;
+        }
+
+        section {
+            background-color: brown;
+            padding: 15px;
+            margin-top: 20px;
+            border-left: 5px solid rgb(133, 70, 70);
+            border-radius: 5px;
+        }
+
+        footer {
+            margin-top: 40px;
+            font-weight: bold;
+        }
+
+        @media (min-width: 600px) {
+            body {
+                margin: 40px;
+                font-size: 18px;
+            }
+
+            img {
+                width: 400px;
+            }
+
+            header, footer {
+                padding: 25px;
+            }
+        }
+
+        @media (min-width: 900px) {
+            body {
+                max-width: 800px;
+                margin: auto;
+                padding: 40px;
+            }
+
+            h1 {
+                font-size: 2em;
+            }
+
+            img {
+                width: 600px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Delicious Chocolate Cake</h1>
+        <p><em>The perfect treat for every occasion!</em></p>
+    </header>
+
+    <h2>Ingredients</h2>
+    <ul>
+        <li>1 and 1/2 cups of flour</li>
+        <li>1 cup of sugar</li>
+        <li>1/2 cup of cocoa powder</li>
+        <li>2 eggs</li>
+        <li>1 cup of milk</li>
+        <li>1/2 cup of butter</li>
+        <li>1 tsp of baking powder</li>
+        <li>1 tsp of vanilla extract</li>
+    </ul>
+
+    <h2>Directions</h2>
+    <ol>
+        <li>Preheat the oven to 350°F (175°C).</li>
+        <li>In a bowl, combine flour, sugar, cocoa powder, and baking powder.</li>
+        <li>Whisk in the eggs, milk, melted butter, and vanilla extract until smooth.</li>
+        <li>Pour the batter into a greased cake pan and bake for 30 minutes.</li>
+        <li>Let the cake cool, then frost with your favorite chocolate frosting!</li>
+    </ol>
+
+    <section>
+        <h2>Notes</h2>
+        <p><b>Note:</b> If you want a richer cake, try adding some chocolate chips into the batter. 
+        You can also top the cake with berries for a fresh twist!</p>
+    </section>
+
+    <figure>
+        <img src="https://www.flurys.com/cdn/shop/products/ChocolateCake_1.jpg?v=1676363155&width=1024" alt="A delicious chocolate cake">
+        <figcaption><span style="color:blue;"><strong>This is what your cake should look like once you're done!</strong></span></figcaption>
+    </figure>
+
+    <footer>
+        Recipe created with love by Prajith 💖
+    </footer>
+
+    <script src="tests/FunctionsTest.js"></script>
+</body>
+</html>

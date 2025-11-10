@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Jasmine Spec Runner v2.8.0</title>
+    <link rel="stylesheet" href="jasmine/jasmine-2.8.0/jasmine.css" />
+    <link rel="stylesheet" href="main.css" />
+    <script src="jasmine/jasmine-2.8.0/jasmine.js"></script>
+    <script src="jasmine/jasmine-2.8.0/jasmine-html.js"></script>
+    <script src="jasmine/jasmine-2.8.0/boot.js"></script>
+    <!-- include source files here... -->
+    <script src="src/app.js"></script>
+    <!-- include spec files here... -->
+    <script src="tests/FunctionsTest.js"></script>
+
+    <style>
+      body {
+        font-family: 'Segoe UI', sans-serif;
+        background-color: #f0f4f8;
+        margin: 0;
+        padding: 20px;
+      }
+  
+      h1 {
+        text-align: center;
+        color: #d62828;
+      }
+  
+      form {
+        max-width: 600px;
+        margin: auto;
+        background-color: #ffffff;
+        padding: 20px;
+        border-radius: 10px;
+        box-shadow: 0 0 10px rgba(0,0,0,0.1);
+      }
+  
+      label {
+        display: block;
+        margin-top: 15px;
+        font-weight: bold;
+      }
+  
+      input[type="text"],
+      input[type="email"],
+      select,
+      textarea {
+        width: 100%;
+        padding: 10px;
+        margin-top: 5px;
+        border: 1px solid #ccc;
+        border-radius: 5px;
+      }
+  
+      input[type="radio"],
+      input[type="checkbox"] {
+        margin-right: 10px;
+      }
+  
+      .form-group {
+        margin-bottom: 20px;
+      }
+  
+      input[type="submit"] {
+        background-color: #003049;
+        color: white;
+        padding: 10px 20px;
+        border: none;
+        border-radius: 5px;
+        cursor: pointer;
+        margin-top: 20px;
+      }
+  
+      input[type="submit"]:hover {
+        background-color: #005f73;
+      }
+    </style>
+  </head>
+  <body>
+  
+    <h1>Kalvium Student Life Survey</h1>
+  
+    <form>
+      <div class="form-group">
+        <label for="name">Name:</label>
+        <input type="text" id="name" name="name" placeholder="Enter your name" required>
+      </div>
+  
+      <div class="form-group">
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email" placeholder="Enter your email" required>
+      </div>
+  
+      <div class="form-group">
+      <p><strong>How would you rate your overall experience?</strong></p>
+      
+      <label>
+        <input type="radio" name="experience" value="Excellent"> Excellent
+      </label><br>
+      
+      <label>
+        <input type="radio" name="experience" value="Good"> Good
+      </label><br>
+      
+      <label>
+        <input type="radio" name="experience" value="Average"> Average
+      </label><br>
+      
+      <label>
+        <input type="radio" name="experience" value="Poor"> Poor
+      </label>
+    </div>
+    
+  
+    <div class="form-group">
+    <p><strong>What activities do you enjoy at Kalvium?</strong></p>
+  
+    <label>
+      <input type="checkbox" name="activities[]" value="Coding"> Coding
+    </label><br>
+  
+    <label>
+      <input type="checkbox" name="activities[]" value="Sports"> Sports
+    </label><br>
+  
+    <label>
+      <input type="checkbox" name="activities[]" value="Music"> Music
+    </label><br>
+  
+    <label>
+      <input type="checkbox" name="activities[]" value="Squad Hangouts"> Squad Hangouts
+    </label>
+  </div>
+  
+  
+      <div class="form-group">
+        <label for="communication">Preferred mode of communication:</label>
+        <select id="communication" name="communication">
+          <option value="email">Email</option>
+          <option value="phone">Phone</option>
+          <option value="slack">Slack</option>
+          <option value="in-person">In-person</option>
+        </select>
+      </div>
+  
+      <div class="form-group">
+        <label for="feedback">Additional Feedback:</label>
+        <textarea id="feedback" name="feedback" rows="4" placeholder="Share your thoughts..."></textarea>
+      </div>
+  
+      <input type="submit" value="Submit Survey">
+    </form>
+
+    
+  </body>
+</html>
